@@ -22,3 +22,9 @@
 
 Além de todas essas coisas que me foram proporcionadas pela busca de conhecimento e experiências no mundo tecnológico, minha maior motivação hoje é poder compartilhar desses conhecimentos e aprendizados para meu filho no futuro.   
  
+## Mas Vamos utilizar esse espaço para desenvolver conhecimentos em diversas áreas como:
+- Games
+- DevOps
+- Design
+
+### Aqui é um ambiente que me proporciona expandir e armazenar o meu conhecimento. 
